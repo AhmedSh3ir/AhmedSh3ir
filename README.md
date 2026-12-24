@@ -1,4 +1,4 @@
-[![Ahmed Sh3ir — Software Developer](banner.png)](https://github.com/AhmedSh3ir/Dynamic-Island)
+![Ahmed Sh3ir](https://raw.githubusercontent.com/AhmedSh3ir/AhmedSh3ir/5c955168aab025a99508a7a92aa80674ffb2fbcd/banner.png)
 
 ## Featured project  ·  [Dynamic Island](https://github.com/AhmedSh3ir/Dynamic-Island)
 
