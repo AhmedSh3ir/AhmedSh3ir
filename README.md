@@ -4,7 +4,7 @@
 
 I built a compact Windows widget so I could switch tracks and check the next prayer time without leaving the app I’m using. Each media player gets its own controls, and the widget collapses when I’m done.
 
-**[Download for Windows x64 ↓](https://github.com/AhmedSh3ir/Dynamic-Island/releases/download/v3.1.1/Dynamic-Island-3.1.1-Windows-x64.zip)**　 · 　[Release notes](https://github.com/AhmedSh3ir/Dynamic-Island/releases/latest)　 · 　`C++` `Win32`
+**[Download for Windows x64 ↓](https://github.com/AhmedSh3ir/Dynamic-Island/releases/download/v3.2.1/Dynamic-Island-3.2.1-Windows-x64.zip)**　 · 　[Release notes](https://github.com/AhmedSh3ir/Dynamic-Island/releases/latest)　 · 　`C++` `Win32`
 
 ## More projects
 
