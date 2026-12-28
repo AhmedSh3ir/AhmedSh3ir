@@ -8,9 +8,9 @@ I use C++ and Win32, PHP, Laravel, Next.js, Python and MySQL.
 
 I built Dynamic Island for Windows to control playback, adjust per-app volume and check prayer times without switching apps. It also captures screenshots and records the screen with separate microphone and system audio levels.
 
-In **3.6.2**, I reduced the CPU work behind the spring animation and refreshed the Graphite theme. The widget remembers its monitor, hides during full-screen games and videos, and comes back with **Ctrl + Alt + I**. You can also customize prayer calculations and choose which prayers play the adhan.
+In **3.6.3**, I improved Arabic vowel marks in dhikr, put the app name first in the volume controls and labeled the time elapsed between prayers. The widget remembers its monitor, hides during full-screen games and videos, and comes back with **Ctrl + Alt + I**.
 
-**[Download 3.6.2 for Windows x64 ↓](https://github.com/AhmedSh3ir/Dynamic-Island/releases/download/v3.6.2/Dynamic-Island-3.6.2-Windows-x64.zip)**　 · 　[Release notes](https://github.com/AhmedSh3ir/Dynamic-Island/releases/latest)　 · 　`C++` `Win32`
+**[Download 3.6.3 for Windows x64 ↓](https://github.com/AhmedSh3ir/Dynamic-Island/releases/download/v3.6.3/Dynamic-Island-3.6.3-Windows-x64.zip)**　 · 　[Release notes](https://github.com/AhmedSh3ir/Dynamic-Island/releases/latest)　 · 　`C++` `Win32`
 
 ## Projects
 
